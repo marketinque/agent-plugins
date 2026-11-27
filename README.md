@@ -12,7 +12,7 @@ This one repository is the plugin for four tools. Each reads its own manifest:
 
 | Tool | Manifest | Install |
 |---|---|---|
-| Claude Code | `.claude-plugin/plugin.json`, `.mcp.json` | `/plugin marketplace add marketinque/agent-plugins`, then `/plugin install marketinque@marketinque` |
+| Claude Code | `claude-code/` (marketplace at `.claude-plugin/marketplace.json`) | `/plugin marketplace add marketinque/agent-plugins`, then `/plugin install marketinque@marketinque` |
 | Gemini CLI | `gemini-extension.json`, `GEMINI.md` | `gemini extensions install https://github.com/marketinque/agent-plugins` |
 | Antigravity CLI | `.antigravity-plugin/plugin.json`, `mcp_config.json` | `agy plugin install https://github.com/marketinque/agent-plugins` |
 | Cursor | `.cursor-plugin/plugin.json`, `mcp.json` | Cursor Marketplace, or add the server by hand (https://marketinque.com/connect) |

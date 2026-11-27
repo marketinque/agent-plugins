@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "marketinque",
-      "source": "./",
+      "source": "./claude-code",
       "description": "Your marketing, run by your agent: a 498-step SaaS launch plan, 958 backlink sources and a daily run sheet as MCP tools. Drafts wait for your yes.",
       "version": "1.0.0",
       "category": "productivity",
