@@ -37,6 +37,11 @@ Claude Code keeps the key in your system's secure credential store and sends it 
 
 The server's own prompts are there too, as `/mcp__marketinque__<name>`: `do-my-marketing`, `get-backlinks`, `launch-plan`, `ideas`, `review` and more.
 
+## Data it handles
+
+- **marketinque's server** (https://marketinque.com/mcp) stores your project's plan progress, drafts, waitlist signups and the people you choose to contact (names, roles, emails, profile links). It keeps them until you delete the project. Details: https://marketinque.com/privacy.
+- **Other services:** the `get-backlinks` skill fills directory submission forms on third-party sites in your browser, with your product's kit (name, URL, descriptions) and the email you choose. It stops before each final submit, which is yours. Nothing else leaves for a service other than marketinque.
+
 ## What it never does
 
 - Create an account, type a password, solve a CAPTCHA, or press a final submit on someone else's site.

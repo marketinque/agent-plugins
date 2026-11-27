@@ -42,6 +42,11 @@ In Claude Code the same are commands: `/marketinque:do-my-marketing`, `/marketin
 
 To run it every day with nobody there, see https://marketinque.com/connect#daily. It has a recipe for each tool, and for GitHub Actions, n8n, Make and Zapier.
 
+## Data it handles
+
+- **marketinque's server** (https://marketinque.com/mcp) stores your project's plan progress, drafts, waitlist signups and the people you choose to contact (names, roles, emails, profile links). It keeps them until you delete the project. Details: https://marketinque.com/privacy.
+- **Other services:** the `get-backlinks` skill fills directory submission forms on third-party sites in your browser, with your product's kit (name, URL, descriptions) and the email you choose. It stops before each final submit, which is yours. Nothing else leaves for a service other than marketinque.
+
 ## What it never does
 
 - Create an account, type a password, solve a CAPTCHA, or press a final submit on someone else's site.
