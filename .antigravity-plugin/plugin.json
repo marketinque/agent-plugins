@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "marketinque",
+  "displayName": "marketinque",
+  "description": "Your marketing, run by your agent: a 498-step SaaS launch plan, 958 backlink sources and a daily run sheet as MCP tools. Drafts wait for your yes.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "marketinque",
+    "url": "https://marketinque.com"
+  },
+  "homepage": "https://marketinque.com/connect",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "growth",
+    "seo",
+    "backlinks",
+    "launch",
+    "saas"
+  ],
+  "suggestedPrompts": [
+    "Do my marketing.",
+    "What should I do next to get my first users?",
+    "Submit my product to the next 10 free dofollow directories."
+  ]
+}

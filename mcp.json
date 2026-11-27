@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "marketinque": {
+      "url": "https://marketinque.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MARKETINQUE_TOKEN}"
+      }
+    }
+  }
+}

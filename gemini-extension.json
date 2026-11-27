@@ -1,0 +1,23 @@
+{
+  "name": "marketinque",
+  "version": "1.0.0",
+  "description": "Your marketing, run by your agent: a 498-step SaaS launch plan, 958 backlink sources and a daily run sheet as MCP tools. Drafts wait for your yes.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "marketinque": {
+      "httpUrl": "https://marketinque.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MARKETINQUE_TOKEN}"
+      },
+      "timeout": 600000
+    }
+  },
+  "settings": [
+    {
+      "name": "marketinque project key",
+      "description": "Optional. Starts with mq_; make one at https://marketinque.com/connect. Empty: the free tier, read-only.",
+      "envVar": "MARKETINQUE_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

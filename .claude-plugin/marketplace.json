@@ -1,0 +1,28 @@
+{
+  "name": "marketinque",
+  "owner": {
+    "name": "marketinque",
+    "url": "https://marketinque.com"
+  },
+  "metadata": {
+    "description": "marketinque for Claude Code: the daily marketing run, the launch plan and the backlink index.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "marketinque",
+      "source": "./",
+      "description": "Your marketing, run by your agent: a 498-step SaaS launch plan, 958 backlink sources and a daily run sheet as MCP tools. Drafts wait for your yes.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": [
+        "marketing",
+        "growth",
+        "seo",
+        "backlinks",
+        "launch"
+      ],
+      "homepage": "https://marketinque.com/connect"
+    }
+  ]
+}

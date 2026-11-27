@@ -1,0 +1,36 @@
+{
+  "name": "marketinque",
+  "displayName": "marketinque",
+  "version": "1.0.0",
+  "description": "Your marketing, run by your agent: a 498-step SaaS launch plan, 958 backlink sources and a daily run sheet as MCP tools. Drafts wait for your yes.",
+  "author": {
+    "name": "marketinque",
+    "url": "https://marketinque.com"
+  },
+  "homepage": "https://marketinque.com/connect",
+  "repository": "https://github.com/marketinque/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "growth",
+    "seo",
+    "backlinks",
+    "launch",
+    "saas",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://marketinque.com/connect",
+  "supportUrl": "https://marketinque.com/connect#faq",
+  "privacyPolicyUrl": "https://marketinque.com/privacy",
+  "termsOfServiceUrl": "https://marketinque.com/terms",
+  "userConfig": {
+    "marketinque_token": {
+      "type": "string",
+      "title": "marketinque project key (optional)",
+      "description": "Starts with mq_. Make one at https://marketinque.com/connect. Leave it empty for the free tier: the plan, the directory index and the library, read-only.",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "marketinque": {
+      "url": "https://marketinque.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MARKETINQUE_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "MARKETINQUE_TOKEN",
+          "title": "marketinque project key",
+          "description": "Starts with mq_. Made in your project's console.",
+          "link": "https://marketinque.com/connect"
+        }
+      ]
+    }
+  }
+}

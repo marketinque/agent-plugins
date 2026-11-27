@@ -1,0 +1,32 @@
+{
+  "name": "marketinque",
+  "version": "1.0.0",
+  "description": "Your marketing, run by your agent: a 498-step SaaS launch plan, 958 backlink sources and a daily run sheet as MCP tools. Drafts wait for your yes.",
+  "author": {
+    "name": "marketinque"
+  },
+  "homepage": "https://marketinque.com/connect",
+  "repository": "https://github.com/marketinque/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "growth",
+    "seo",
+    "backlinks",
+    "launch"
+  ],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "MARKETINQUE_TOKEN": {
+        "type": "string",
+        "title": "marketinque project key",
+        "description": "Starts with mq_. Made at https://marketinque.com/connect."
+      }
+    },
+    "required": [
+      "MARKETINQUE_TOKEN"
+    ]
+  }
+}
